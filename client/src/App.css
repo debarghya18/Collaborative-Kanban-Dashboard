@@ -628,7 +628,7 @@
   gap: 8px;
   font-size: 11px;
   color: var(--text-subtle);
-  u font-weight: 500;
+  font-weight: 500;
 }
 
 .task-id,
